@@ -1,0 +1,10 @@
+<mat-nav-list>
+
+    @for(message of _notificationList; track message) {
+        <a mat-list-item (click)="close($event)">
+            <span matListItemTitle>{{message.title}}</span>
+            <span matListItemLine>{{message.message}}</span>
+        </a>
+    }
+
+</mat-nav-list>
